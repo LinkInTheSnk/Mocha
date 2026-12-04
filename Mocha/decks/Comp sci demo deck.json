@@ -1,0 +1,35 @@
+{
+    "name": "Comp sci demo deck",
+    "cards": [
+        {
+            "type": "Flashcard",
+            "question": "What is the purpose of an algorithm?",
+            "answer": "To provide a step\u2011by\u2011step, finite set of instructions that solves a problem or performs a computation.",
+            "difficulty": 1
+        },
+        {
+            "type": "Flashcard",
+            "question": "What is the difference between a compiler and an interpreter?",
+            "answer": "What is the difference between a compiler and an interpreter?",
+            "difficulty": 2
+        },
+        {
+            "type": "Flashcard",
+            "question": "What is Big\u2011O notation used for?",
+            "answer": "What is Big\u2011O notation used for?",
+            "difficulty": 3
+        },
+        {
+            "type": "Flashcard",
+            "question": "What is multithreading?",
+            "answer": "A technique where a CPU executes multiple threads concurrently to improve performance and responsiveness.",
+            "difficulty": 4
+        },
+        {
+            "type": "Flashcard",
+            "question": "What is the difference between symmetric and asymmetric encryption?",
+            "answer": "Symmetric encryption uses one shared key for encryption and decryption; asymmetric encryption uses a public key for encryption and a private key for decryption.",
+            "difficulty": 5
+        }
+    ]
+}
